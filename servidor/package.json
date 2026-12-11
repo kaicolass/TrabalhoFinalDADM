@@ -1,0 +1,10 @@
+{
+  "name": "cor-certa-api",
+  "version": "1.0.0",
+  "description": "WebService JSON para registrar e consultar partidas do jogo Cor Certa",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
