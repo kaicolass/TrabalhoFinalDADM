@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#16162B</color>
+    <color name="cartao">#24244A</color>
+    <color name="texto">#FFFFFF</color>
+    <color name="texto_suave">#A9A9D0</color>
+    <color name="destaque">#7C4DFF</color>
+    <color name="acerto">#2E7D32</color>
+    <color name="erro">#C62828</color>
+    <color name="ouro">#FFC107</color>
+    <color name="prata">#B0BEC5</color>
+    <color name="bronze">#CD7F32</color>
+    <color name="vermelho">#E53935</color>
+    <color name="azul">#1E88E5</color>
+    <color name="verde">#43A047</color>
+    <color name="amarelo">#FDD835</color>
+    <color name="roxo">#8E24AA</color>
+    <color name="laranja">#FB8C00</color>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cor Certa</string>
+    <string name="api_base_url">http://10.0.2.2:3000</string>
+    <string name="subtitulo">Leia a palavra, veja a cor e decida rápido!</string>
+    <string name="recorde">Seu recorde</string>
+    <string name="apelido">Seu apelido</string>
+    <string name="dificuldade">Dificuldade</string>
+    <string name="facil">Fácil</string>
+    <string name="normal">Normal</string>
+    <string name="dificil">Difícil</string>
+    <string name="jogar">Nova partida</string>
+    <string name="historico">Histórico de Jogadas</string>
+    <string name="regras">Toque no botão da COR da tinta ou do SIGNIFICADO da palavra, conforme a instrução. Acerto: +10 pontos e bônus de sequência. Erro: −5 pontos e −2 segundos.</string>
+    <string name="pontos">Pontos</string>
+    <string name="tempo">Tempo</string>
+    <string name="desistir">Desistir</string>
+    <string name="toque_cor">Toque na COR da tinta</string>
+    <string name="toque_palavra">Toque no que a PALAVRA diz</string>
+    <string name="fim_titulo">Fim de jogo!</string>
+    <string name="fim_novo_recorde">Fim de jogo! Novo recorde!</string>
+    <string name="fim_mensagem">Pontuação final: %1$d\nAcertos: %2$d\nErros: %3$d\nMelhor sequência: %4$d</string>
+    <string name="jogar_novamente">Jogar novamente</string>
+    <string name="tela_inicial">Tela inicial</string>
+    <string name="desistir_titulo">Desistir da partida?</string>
+    <string name="desistir_mensagem">A partida atual não será registrada.</string>
+    <string name="sim">Sim, desistir</string>
+    <string name="continuar">Continuar</string>
+    <string name="enviado">Partida registrada no WebService</string>
+    <string name="falha_envio">Sem conexão com o WebService. Recorde salvo localmente.</string>
+    <string name="recentes">10 Recentes</string>
+    <string name="top10">Top 10</string>
+    <string name="sem_registros">Nenhuma partida registrada ainda.</string>
+    <string name="falha_consulta">Não foi possível consultar o WebService.</string>
+    <string name="tentar_novamente">Tentar novamente</string>
+    <string name="voltar">Voltar</string>
+    <string name="combo">Sequência x%1$d</string>
+    <string name="duracao">%1$ds</string>
+    <string name="badge_recorde">RECORDE</string>
+</resources>
